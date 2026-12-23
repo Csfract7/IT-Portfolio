@@ -1,7 +1,38 @@
-#I intend to use this repository to document my education and experiences in the world of Information Technology, Networking, and Cybersecurity. 
+# IT & Networking Portfolio
 
-#Whats Included:
+A collection of hands-on IT projects, networking simulations, systems administration exercises, and troubleshooting documentation.
 
-  ##Various experiences working with and troubleshooting hardware and software related to a variety of computer and network related task.
-  ##Virtual Labs done in PacketTracer to practice networking and security
-  ##Homelab construction with anecdotal documentation on the results. 
+## Areas of Focus
+- Network infrastructure
+- VLAN configuration and routing
+- Network security
+- Systems administration
+- Hardware and software troubleshooting
+- IT automation
+- Homelab development
+
+## Current Projects
+
+| Project | Technology | Status |
+|---|---|---|
+| Network Fundamentals | Cisco Packet Tracer | Complete |
+| Static Routing | Cisco Packet Tracer | Complete |
+| Inter-VLAN Routing | Cisco Packet Tracer | Complete |
+| DHCP Server | TBD | Planned |
+| IPsec VPN | TBD | Planned |
+| Network Storage | TBD | Planned |
+| Homelab Firewall | OPNsense / pfSense | Planned |
+| Link Aggregation | TBD | Planned |
+
+## Certifications
+- CompTIA A+
+- CompTIA Network+
+- Google Cybersecurity
+
+## Repository Navigation
+- Networking
+- Homelab
+- Systems Administration
+- Troubleshooting
+- Scripts
+- Documentation
