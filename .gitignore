@@ -1,0 +1,17 @@
+# Credentials
+.env
+*.pem
+*.key
+*.pfx
+
+# Configuration backups
+*.bak
+*.backup
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Obsidian personal settings
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
