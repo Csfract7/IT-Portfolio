@@ -31,7 +31,7 @@ The network was expanded to include multiple VLANs and inter-VLAN routing.
 - VLAN 20 – Workstations
 - VLAN 30 – Network printer
 
-*[[Screenshot 2026-12-22 205138.png]]*
+*![Topology](screenshots/Screenshot 2026-12-22 205138.png)*
 
 ## IP Addressing
 Devices were configured with static IP addressing and appropriate subnet and gateway settings.
