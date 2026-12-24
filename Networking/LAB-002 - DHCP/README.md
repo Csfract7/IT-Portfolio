@@ -40,7 +40,7 @@ Configure a centralized DHCP server to dynamically assign IP addresses to device
 
 Two separate subnets connected through a Cisco 2911 router. One subnet contains the centralized DHCP server, while the router provides DHCP relay functionality for the second subnet.
 
-**Screenshot:** [[NetworkTopologyLab2.png]]
+**Screenshot:** ![NetworkTopologyLab2.png](screenshots/NetworkTopologyLab2.png)
 
 ## IP Addressing
 
