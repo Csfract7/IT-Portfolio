@@ -43,7 +43,7 @@ An IPsec site-to-site VPN was also considered as an extension but was deferred.
 
 Two separate LANs connected through an ISP router, with static routes configured to enable communication between them.
 
-![Toplogy.png](screenshot/Topology.png)
+![Toplogy.png](screenshots/Topology.png)
 ## IP Addressing
 
 |Network|Subnet|
@@ -106,7 +106,7 @@ An IPsec site-to-site VPN was initially planned. Packet Tracer's security featur
 ## Files
 
 - **Screenshots:** 
-	- ![Pingtest.png](screenshot/Pingtest.png)
+	- ![Pingtest.png](screenshots/Pingtest.png)
     
 
 
