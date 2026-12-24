@@ -86,19 +86,19 @@ Two separate subnets connected through a Cisco 2911 router. One subnet contains 
 
 **Screenshots:**
 
-- [[DHCP Pools.png]]
+- ![DHCP-Pools.png](screenshots/DHCP-Pools.png)
     
-- [[DORA - Discover.png]]
+- ![DORA-Discover.png](screenshots/DORA-Discover.png)
       
-- [[DORA - Offer.png]]
+- ![DORA-Offer.png](screenshots/DORA-Offer.png)
       
-- [[DORA - Request.png]]
+- ![DORA-Request.png](screenshots/DORA-Request.png)
       
-- [[DORA - Acknowledge.png]]
+- ![DORA-Acknowledge.png](screenshots/DORA-Acknowledge.png)
       
-- [[DORA - DHCP Relay.png]]
+- ![DORA-DHCP-Relay.png](screenshots/DORA-DHCP-Relay.png)
       
-- [[DORA - DHCP Relay2.png]]  
+- ![DORA-DHCP-Relay2.png](screenshots/DORA-DHCP-Relay2.png)
 
 ## Troubleshooting
 
