@@ -43,7 +43,7 @@ An IPsec site-to-site VPN was also considered as an extension but was deferred.
 
 Two separate LANs connected through an ISP router, with static routes configured to enable communication between them.
 
-![Toplogy.png](screenshots/Topology.png)
+![Toplogy.png](screenshots/Toplogy.png)
 ## IP Addressing
 
 |Network|Subnet|
