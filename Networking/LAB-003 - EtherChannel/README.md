@@ -29,7 +29,7 @@ Configure an EtherChannel between two Cisco switches using three physical Ethern
 
 Two Cisco 2960 switches connected using three Ethernet links aggregated into a single logical EtherChannel.
 
-**Screenshot:** [[Topology.png]]
+**Screenshot:** ![Topology.png](screenshots/Topology.png)
 
 ## IP Addressing
 
@@ -55,8 +55,8 @@ Not applicable. This lab focused on Layer 2 link aggregation.
 **Actual Result:** Successful. EtherChannel aggregation and failover were verified.
 
 **Screenshots:**
-- [[EtherChannelSummary.png]] — Aggregated link verification.
-- [[failoverTest.png]] — Failover test results.
+- ![EtherChannelSummary.png](screenshots/EtherChannelSummary.png) — Aggregated link verification.
+- ![failoverTest.png](screenshots/failoverTest.png) — Failover test results.
 
 ## Troubleshooting
 
